@@ -1,0 +1,13 @@
+{
+  "app": "base-defense",
+  "slug": "forest",
+  "name": "작은 숲의 요새",
+  "englishName": "Forest Outpost",
+  "target": "msstore-pwa",
+  "basePrefix": "/sigo-games",
+  "builtAt": "2026-11-30T14:57:27.619Z",
+  "sourceSha256": "b8f020eb767c7d90397512c5c90e1d9e98c8fc8d358b072602e1da6de15683b0",
+  "rating": null,
+  "storeUrl": null,
+  "submissionStatus": "not-submitted"
+}

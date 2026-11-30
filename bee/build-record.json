@@ -1,0 +1,13 @@
+{
+  "app": "mission-survivor",
+  "slug": "bee",
+  "name": "꿀벌의 작은 모험",
+  "englishName": "Little Bee",
+  "target": "msstore-pwa",
+  "basePrefix": "/sigo-games",
+  "builtAt": "2026-11-30T14:57:38.475Z",
+  "sourceSha256": "927096a701af5c0b43e83d947275c3becbd2a19a8079f1d83907d5185bd66fa4",
+  "rating": null,
+  "storeUrl": null,
+  "submissionStatus": "not-submitted"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "/sigo-games/forest/",
+  "name": "작은 숲의 요새",
+  "short_name": "작은 숲의 요새",
+  "description": "숲속에서 자원을 모으고 방어 시설을 세워 요새를 지키는 싱글플레이 전략 방어 게임입니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "/sigo-games/forest/",
+  "scope": "/sigo-games/forest/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#174e3b",
+  "theme_color": "#174e3b",
+  "categories": [
+    "games",
+    "strategy"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshots/forest-desktop-1-camp.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "작은 숲의 요새 캠프 화면"
+    },
+    {
+      "src": "./screenshots/forest-desktop-2-play.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "작은 숲의 요새 전투 및 건설 화면"
+    }
+  ]
+}

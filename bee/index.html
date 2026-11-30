@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#faf7ee" />
+    <title>꿀벌의 작은 모험</title>
+    <script type="module" crossorigin src="./assets/index-DRe2QWzx.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DCjtvgyC.css">
+      <meta name="description" content="작은 꿀벌과 함께 네 개의 미션에 도전하고 무기와 장비를 성장시키는 3분 생존 액션 게임입니다." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+      <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(function () {});
+        });
+      }
+    </script>
+  </body>
+</html>

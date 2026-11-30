@@ -1,0 +1,112 @@
+{
+  "version": 5,
+  "created": "2026-10-25",
+  "source": "OpenAI built-in imagegen; original project artwork",
+  "coordinateSystem": "Equal 2x2 cells, zero-based row-major. Canvas and SVG share the same files. Weapon projectiles point right (+X).",
+  "assets": [
+    {
+      "file": "bee-atlas.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha": true,
+      "cells": [
+        "calm-right",
+        "happy-right",
+        "brave-right",
+        "hurt-right"
+      ],
+      "usage": "Lobby expressions; horizontal gameplay expressions. Mirror for left."
+    },
+    {
+      "file": "bee-directions.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha": true,
+      "cells": [
+        "right",
+        "up-rear",
+        "down-front",
+        "up-right-rear"
+      ],
+      "usage": "Gameplay eight-way facing; left/NW/SW use mirroring; SE/SW use slight tilt. Clothes share the transform."
+    },
+    {
+      "file": "weapons-v5.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha": true,
+      "cells": [
+        "honey",
+        "homing",
+        "petal",
+        "thorn"
+      ],
+      "usage": "v5 distinct silhouettes: round amber honey, cyan homing star, magenta orbit flower, thin emerald piercing spear. Shared by icons and combat. Original weapons.png retained as source history.",
+      "bytes": 766308
+    },
+    {
+      "file": "enemies.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha": true,
+      "cells": [
+        "chaser",
+        "charger",
+        "ranged",
+        "elite"
+      ],
+      "usage": "Faces down in source; rotated to movement/locked attack direction. Health bars remain horizontal."
+    },
+    {
+      "file": "meadow.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha": false,
+      "usage": "Arena and lobby background."
+    },
+    {
+      "file": "story-start.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha": false,
+      "cells": [
+        "meadow",
+        "leaf-tunnel",
+        "dew-pond",
+        "thorn-canyon"
+      ],
+      "usage": "Four chapter opening illustrations; shared by opening and transition comic cuts. SVG crops in StoryScreen; story.ts owns text and panel order.",
+      "bytes": 2990315
+    },
+    {
+      "file": "story-end.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "alpha": false,
+      "cells": [
+        "meadow",
+        "leaf-tunnel",
+        "dew-pond",
+        "thorn-canyon"
+      ],
+      "usage": "Four chapter clear illustrations; progress toward the fortress, not the final rescue. SVG crops in StoryScreen; story.ts owns text and panel order.",
+      "bytes": 2752586
+    }
+  ],
+  "runtime": "src/ui/assets.ts defines URLs and weapon cells; src/game/facing.ts defines direction mapping; src/ui/render.ts draws bodies, clothes, trails and effects. Simulation controls collisions independently of artwork. StoryPanel uses story-start/end; combat bee scale is 0.656 with 6.8-unit collision radius. Pond/thorn landmarks are code-drawn and route backgrounds scroll from persisted distance.",
+  "promptRecord": "docs/games/mission-survivor/art-prompts.md"
+}
