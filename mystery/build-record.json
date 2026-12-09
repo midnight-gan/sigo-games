@@ -1,0 +1,13 @@
+{
+  "app": "mystery-casebook",
+  "slug": "mystery",
+  "name": "여의도 49층: 증발한 100억",
+  "englishName": "Mystery Casebook",
+  "target": "msstore-pwa",
+  "basePrefix": "/sigo-games",
+  "builtAt": "2026-12-09T00:05:40.372Z",
+  "sourceSha256": "3715ee5fbabb4ddf74c46e04f21724673e75f80d9071bf771443ba940d4a58db",
+  "rating": null,
+  "storeUrl": null,
+  "submissionStatus": "not-submitted"
+}

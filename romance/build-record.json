@@ -1,0 +1,13 @@
+{
+  "app": "messenger-romance",
+  "slug": "romance",
+  "name": "새벽 2시, 읽씹금지",
+  "englishName": "No Ghosting 2AM",
+  "target": "msstore-pwa",
+  "basePrefix": "/sigo-games",
+  "builtAt": "2026-12-09T00:05:46.457Z",
+  "sourceSha256": "b9967f5e69ff7eb713c425110e7a4e6828363e9954224529877fa2c8cbd8dcb8",
+  "rating": null,
+  "storeUrl": null,
+  "submissionStatus": "not-submitted"
+}

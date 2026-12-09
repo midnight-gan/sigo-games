@@ -1,0 +1,48 @@
+{
+  "id": "/sigo-games/mystery/",
+  "name": "여의도 49층: 증발한 100억",
+  "short_name": "여의도 49층",
+  "description": "밀실 피습과 100억 증발 사건의 물증을 수집하고 논리 퍼즐과 심문 탄핵으로 진범을 밝히는 단편 추리 어드벤처 게임입니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "/sigo-games/mystery/",
+  "scope": "/sigo-games/mystery/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f9fafb",
+  "theme_color": "#1b64da",
+  "categories": [
+    "games",
+    "adventure"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshots/mystery-desktop-1-title.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "여의도 49층 타이틀 화면"
+    },
+    {
+      "src": "./screenshots/mystery-desktop-2-play.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "여의도 49층 사건 조사 화면"
+    }
+  ]
+}

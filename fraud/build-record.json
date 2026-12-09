@@ -1,0 +1,13 @@
+{
+  "app": "fraud-desk",
+  "slug": "fraud",
+  "name": "수상한 심사관",
+  "englishName": "Fraud Desk",
+  "target": "msstore-pwa",
+  "basePrefix": "/sigo-games",
+  "builtAt": "2026-12-09T00:05:34.252Z",
+  "sourceSha256": "a393aa7e630af35c853fa6211dd2e3dce09f8b961215d5724f3bb860bc5a2133",
+  "rating": null,
+  "storeUrl": null,
+  "submissionStatus": "not-submitted"
+}
