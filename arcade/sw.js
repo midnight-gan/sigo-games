@@ -1,8 +1,8 @@
-const CACHE_NAME = "arcade-065676d107";
+const CACHE_NAME = "arcade-78d4be7916";
 const PRECACHE_URLS = [
   "./",
-  "./assets/index-CcB5Dx6c.js",
-  "./assets/index-DEpiPMZt.css",
+  "./assets/index-BtIi8KYW.css",
+  "./assets/index-DzhQoc8G.js",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./index.html",
