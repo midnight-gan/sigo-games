@@ -1,4 +1,4 @@
-const CACHE_NAME = "romance-565cf0fdc3";
+const CACHE_NAME = "romance-1fb545d223";
 const PRECACHE_URLS = [
   "./",
   "./assets/avatar-luna-DwMmwpCr.webp",
@@ -8,8 +8,8 @@ const PRECACHE_URLS = [
   "./assets/cg-record-shop-rain-DEqGf5eH.webp",
   "./assets/cg-rehearsal-dark-Dc2HZy15.webp",
   "./assets/cg-showcase-stage-Bj88qSCF.webp",
-  "./assets/index-CQ7rxFF0.js",
   "./assets/index-CZQbFWWI.css",
+  "./assets/index-Dlguaj5g.js",
   "./assets/sns-amp-cat-DbAHce-U.webp",
   "./assets/sns-contract-coffee-DS5OlUSn.webp",
   "./assets/sns-dark-stage-memo-C7KIq8O_.webp",
