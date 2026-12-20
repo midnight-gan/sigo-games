@@ -1,4 +1,4 @@
-const CACHE_NAME = "bee-c6380da3ff";
+const CACHE_NAME = "bee-8b1cbe3f88";
 const PRECACHE_URLS = [
   "./",
   "./art/bee-atlas.png",
@@ -22,8 +22,8 @@ const PRECACHE_URLS = [
   "./art/story-start.png",
   "./art/weapons-v5.png",
   "./art/weapons.png",
-  "./assets/index-_-VUpPpL.css",
-  "./assets/index-CYrsDtDK.js",
+  "./assets/index-Co4-hgfq.css",
+  "./assets/index-CW4tq5SU.js",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./index.html",
