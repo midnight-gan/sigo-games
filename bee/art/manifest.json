@@ -33,6 +33,20 @@
       "usage": "v6 AoE weapons and field pickups: honey pot bomb, electric pollen spark, golden flower capsule, honey crystal XP gem."
     },
     {
+      "file": "cosmetics-hats.png",
+      "size": [1024, 1024],
+      "alpha": true,
+      "cells": ["H01-pilot-goggles", "H02-star-wizard", "H03-blossom-knight", "H04-royal-crown"],
+      "usage": "v8 painterly 3D storybook bee headpieces rendered in Lobby SVG, Wardrobe Boutique, Result, and 8-way Canvas combat."
+    },
+    {
+      "file": "cosmetics-backs.png",
+      "size": [1024, 1024],
+      "alpha": true,
+      "cells": ["B01-hero-cape", "B02-crystal-wings", "B03-starry-cape", "B04-golden-wings"],
+      "usage": "v8 painterly 3D storybook bee capes and fairy/guardian wings rendered in Lobby SVG, Wardrobe Boutique, Result, and 8-way Canvas combat."
+    },
+    {
       "file": "enemies.png",
       "size": [1254, 1254],
       "alpha": true,
