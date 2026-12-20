@@ -5,56 +5,56 @@
   "coordinateSystem": "Equal 2x2 cells, zero-based row-major. Canvas and SVG share the same files. Weapon projectiles point right (+X).",
   "assets": [
     {
-      "file": "bee-atlas.png",
+      "file": "bee-atlas.webp",
       "size": [1254, 1254],
       "alpha": true,
       "cells": ["calm-right", "happy-right", "brave-right", "hurt-right"],
       "usage": "Lobby expressions; horizontal gameplay expressions. Mirror for left."
     },
     {
-      "file": "bee-directions.png",
+      "file": "bee-directions.webp",
       "size": [1254, 1254],
       "alpha": true,
       "cells": ["right", "up-rear", "down-front", "up-right-rear"],
       "usage": "Gameplay eight-way facing; left/NW/SW use mirroring; SE/SW use slight tilt. Clothes share the transform."
     },
     {
-      "file": "weapons-v5.png",
+      "file": "weapons-v5.webp",
       "size": [1254, 1254],
       "alpha": true,
       "cells": ["honey", "homing", "petal", "thorn"],
       "usage": "v5 distinct silhouettes: round amber honey, cyan homing star, magenta orbit flower, thin emerald piercing spear."
     },
     {
-      "file": "extras-v6.png",
+      "file": "extras-v6.webp",
       "size": [1024, 1024],
       "alpha": true,
       "cells": ["bomb", "spark", "capsule", "gem"],
       "usage": "v6 AoE weapons and field pickups: honey pot bomb, electric pollen spark, golden flower capsule, honey crystal XP gem."
     },
     {
-      "file": "cosmetics-hats.png",
+      "file": "cosmetics-hats.webp",
       "size": [1024, 1024],
       "alpha": true,
       "cells": ["H01-pilot-goggles", "H02-star-wizard", "H03-blossom-knight", "H04-royal-crown"],
       "usage": "v8 painterly 3D storybook bee headpieces rendered in Lobby SVG, Wardrobe Boutique, Result, and 8-way Canvas combat."
     },
     {
-      "file": "cosmetics-backs.png",
+      "file": "cosmetics-backs.webp",
       "size": [1024, 1024],
       "alpha": true,
       "cells": ["B01-hero-cape", "B02-crystal-wings", "B03-starry-cape", "B04-golden-wings"],
       "usage": "v8 painterly 3D storybook bee capes and fairy/guardian wings rendered in Lobby SVG, Wardrobe Boutique, Result, and 8-way Canvas combat."
     },
     {
-      "file": "enemies.png",
+      "file": "enemies.webp",
       "size": [1254, 1254],
       "alpha": true,
       "cells": ["chaser", "charger", "ranged", "elite"],
       "usage": "Faces down in source; rotated to movement/locked attack direction. Health bars remain horizontal."
     },
     {
-      "file": "meadow.png",
+      "file": "meadow.webp",
       "size": [1024, 1536],
       "alpha": false,
       "usage": "Mission 01 arena and lobby background."
@@ -102,14 +102,14 @@
       "usage": "Mission 08 Golden Hollow Tree Crown final boss arena background."
     },
     {
-      "file": "story-start.png",
+      "file": "story-start.webp",
       "size": [1254, 1254],
       "alpha": false,
       "cells": ["meadow", "leaf-tunnel", "dew-pond", "thorn-canyon"],
       "usage": "Act 1 (Stages 1-4) opening comic illustrations."
     },
     {
-      "file": "story-end.png",
+      "file": "story-end.webp",
       "size": [1254, 1254],
       "alpha": false,
       "cells": ["meadow", "leaf-tunnel", "dew-pond", "thorn-canyon"],
